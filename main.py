@@ -1,4 +1,5 @@
 """Funniest one-line excuse for forgetting to reply (limit: 200 characters).
+Revision: re-checked the winner against the gate after a local run.
 
 Eight candidates, scored 1-5 each on scene specificity (S), voice (V),
 and ending twist (T). Highest total wins.
